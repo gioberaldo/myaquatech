@@ -1,0 +1,442 @@
+*{
+margin:0;
+padding:0;
+box-sizing: border-box;
+}
+
+.body{
+
+    background-color: black;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.header{
+    border-bottom: 3px solid #00bcd4;
+
+}
+
+.container1 {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 40px;
+}
+
+
+
+.titulo{
+    color: #00bcd4;
+    font-size: 23px;
+}
+.banner{
+    background-image: url('../assets/imgs/banner-index.png');
+    display:flex;
+    justify-content: center;
+    height: 260px;
+    background-size: cover;
+    background-position: center 30%;
+
+}
+
+.navbar{
+    display: flex;
+    align-items: center;
+    list-style: none;
+
+}
+.navbar li{
+    margin-left: 20px;
+
+}
+
+.navbar a{
+    color: orange;
+    text-decoration: none;
+
+}
+
+.agora a {
+    font-weight: bold;
+}
+
+.barra{
+    color: orange;
+    margin: 0 10px;
+}
+
+.container2{
+    display: flex;
+    justify-content: flex-start;
+    margin-right: 120px;
+    position: absolute;
+    
+}
+
+.container2 p{
+    margin: 120px;
+    font-size: 22px;
+    color: white;
+    
+}
+
+.container2 span{
+    font-weight: bold;
+
+}
+
+.social{
+    background-color:#E2E2E2;
+    height: 260px;
+    padding-top: 40px;
+}
+
+.social h4{
+    color: #E0115F;
+    font-size: 16px;
+
+}
+
+.boxes{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+    text-align: center;
+
+}
+
+.box1 {
+    font-size: 20px;
+}
+
+.box1 img{
+    display: flex;
+    width: 70px;
+    display: block;
+    margin: 0 auto 10px; 
+}
+
+.box2 {
+    font-size: 20px;
+}
+
+.box2 img{
+    display: flex;
+    width: 70px;
+    display: block;
+    margin: 0 auto 10px; 
+}
+
+
+.box3 {
+    font-size: 20px;
+}
+
+.box3 img{
+    display: flex;
+    width: 70px;
+    display: block;
+    margin: 0 auto 10px; 
+}
+
+.footer{
+    background-color: #00bcd4;
+    height: 80px;
+
+}
+
+.container h4{
+    padding-top: 8px;
+    color: white;
+    text-align: center;
+    font-size: 11px;
+
+}
+
+.version{
+    color: white;
+    text-align: center;
+    font-size: 13px;
+
+}
+
+/*cadastro*/
+
+.cadastro{
+background-color: black;
+font-family: Arial, Helvetica, sans-serif;
+
+}
+
+.cadastro h1{
+    color: #00bcd4;
+    font-size: 26px;
+}
+
+.cadastro .container{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 40px;
+
+}
+
+.cadastro .agora{
+    font-weight: bold;
+}
+
+.cadastro .barra{
+    color: orange;
+    margin: 0 18px;
+}
+
+.cadastroForm{
+    background-image: url('../assets/imgs/banner-index.png');
+    display:flex;
+    justify-content: center;
+    height: 670px;
+    background-size: cover;
+}
+
+.card-cadastro {
+    background-color: #d9d9d9;
+    width: 600px;
+    padding: 10px 70px;
+    border-radius: 12px;
+    text-align: center;
+}
+
+.card-cadastro h2{
+    color: #ff7aa2;
+    margin-bottom: 20px;
+}
+
+.campo {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    margin-bottom: 15px;
+}
+
+.campo span {
+    color: #ff7aa2;
+    font-weight: bold;
+    margin-bottom: 5px;
+}
+
+.campo input {
+    width: 100%;
+    padding: 10px;
+    border-radius: 8px;
+    border: 2px solid #00bcd4;
+    outline: none;
+}
+
+.botao {
+    margin-top: 15px;
+    padding: 10px;
+    width: 140px;
+    border: none;
+    border-radius: 8px;
+    background-color: #ff2e6a;
+    color: white;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.botao:hover {
+    background-color: #e0265d;
+}
+
+.containerFooter h3{
+    color: white;
+    font-size: 13px;
+    display: flex;
+    justify-content: center;
+    padding-top: 8px;
+}
+
+.containerFooter .version{
+    color: white;
+    font-size: 13px;
+    display: flex;
+    justify-content: flex-start;
+}
+
+/*login*/
+
+.login{
+background-color: black;
+font-family: Arial, Helvetica, sans-serif;
+
+}
+
+.login h1{
+    color: #00bcd4;
+    font-size: 26px;
+}
+
+.login .container{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 40px;
+
+}
+
+.login .agora{
+    font-weight: bold;
+}
+
+.login .barra{
+    color: orange;
+    margin: 0 18px;
+}
+
+.loginForm{
+    background-image: url('../assets/imgs/banner-index.png');
+    display:flex;
+    justify-content: center;
+    height: 670px;
+    background-size: cover;
+}
+
+.card-login{
+    background-color: #d9d9d9;
+    width: 600px;
+    padding: 10px 70px;
+    border-radius: 12px;
+    text-align: center;
+}
+
+.card-login h2{
+    color: #ff7aa2;
+    margin-bottom: 20px;
+}
+
+.login .campo {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    margin-bottom: 15px;
+}
+
+.login .campo span {
+    color: #ff7aa2;
+    font-weight: bold;
+    margin-bottom: 5px;
+}
+
+.login .campo input {
+    width: 100%;
+    padding: 10px;
+    border-radius: 8px;
+    border: 2px solid #00bcd4;
+    outline: none;
+}
+
+.login .botao {
+    margin-top: 15px;
+    padding: 10px;
+    width: 140px;
+    border: none;
+    border-radius: 8px;
+    background-color: #ff2e6a;
+    color: white;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.login .botao:hover {
+    background-color: #e0265d;
+}
+
+.containerFooter h4{
+    color: white;
+    font-size: 13px;
+    display: flex;
+    justify-content: center;
+    padding-top: 8px;
+}
+
+.containerFooter .v3rsion{
+    color: white;
+    font-size: 13px;
+    display: flex;
+    justify-content: flex-start;
+}
+
+/*simulador*/
+
+.simulador{
+background-color: black;
+font-family: Arial, Helvetica, sans-serif;
+
+}
+
+.simulador h1{
+    color: #00bcd4;
+    font-size: 26px;
+}
+
+.simulador .container{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 40px;
+
+}
+
+.simulador .agora{
+    font-weight: bold;
+}
+
+.simulador .barra{
+    color: orange;
+    margin: 0 18px;
+}
+
+.simuladorBanner{
+    background-image: url('../assets/imgs/banner-index.png');
+    display:flex;
+    justify-content: center;
+    align-items: flex-start;
+    height: 670px;
+    background-size: cover;
+}
+
+.simuladorBanner .container{
+    display: flex;
+    padding-top: 100px;
+    flex-direction: column;
+    align-items: center;
+    color: white;
+
+}
+
+.simuladorBanner h2{
+    font-size: 30px;
+}
+
+.texto {
+    display: flex;
+    padding-top: 80px;
+    gap: 20px;
+    text-align: center;
+    justify-content: center;
+    font-size: 18px;
+}
+
+.containerFooter h4{
+    color: white;
+    font-size: 13px;
+    display: flex;
+    justify-content: center;
+    padding-top: 8px;
+}
+
+.containerFooter .versi0n{
+    color: white;
+    font-size: 13px;
+    display: flex;
+    justify-content: flex-start;
+}
